@@ -10,7 +10,7 @@ def test_hello(monkeypatch):
     response = client.get("/hello")
     assert response.status_code == 200
     assert response.json() == {
-        "message": "Hello from JUSTIS demo",
+        "message": "Hello from JUSTIS webinar demo",
         "version": "local",
     }
 
